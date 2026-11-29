@@ -38,6 +38,27 @@
         ]
     },
     {
+        "name": "Force Basto Gate Open",
+        "type": "progressive",
+        "allow_disabled": false,
+        "loop": true,
+        "initial_stage_idx": 0,
+        "stages": [
+            {
+                "img": "images/settings/force_basto_gate_open_off.png",
+                "codes": "force_basto_gate_open, force_basto_gate_open_off",
+                "inherit_codes": false,
+                "name": "Force Basto Gate Open - Off"
+            },
+            {
+                "img": "images/settings/force_basto_gate_open_on.png",
+                "codes": "force_basto_gate_open, force_basto_gate_open_on",
+                "inherit_codes": false,
+                "name": "Force Basto Gate Open - On"
+            }
+        ]
+    },
+    {
         "name": "Progressive Stamps",
         "type": "progressive",
         "allow_disabled": false,

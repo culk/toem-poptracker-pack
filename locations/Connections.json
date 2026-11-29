@@ -2849,7 +2849,10 @@
             },
             {
                 "name": "Basto harbor gate from top",
-                "access_rules": ["^$HAS|watergun,@Basto"],
+                "access_rules": [
+                    "^$HAS|watergun,@Basto",
+                    "force_basto_gate_open_on,@Basto"
+                ],
                 "sections": [
                     {
                         "name": "Basto harbor gate from top                                         ",
@@ -2859,7 +2862,10 @@
             },
             {
                 "name": "Basto harbor gate from bottom",
-                "access_rules": ["^$HAS|watergun,@Basto"],
+                "access_rules": [
+                    "^$HAS|watergun,@Basto",
+                    "force_basto_gate_open_on,@Basto"
+                ],
                 "sections": [
                     {
                         "name": "Basto harbor gate from bottom                                      ",

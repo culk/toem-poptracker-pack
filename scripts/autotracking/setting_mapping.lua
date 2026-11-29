@@ -38,6 +38,13 @@ SETTING_MAPPING = {
             [1] = 1,
         },
     },
+    force_basto_gate_open = {
+        code = "force_basto_gate_open",
+        mapping = {
+            [0] = 0,
+            [1] = 1,
+        },
+    },
     include_items = {
         code = "include_items",
         mapping = {

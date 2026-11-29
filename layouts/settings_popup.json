@@ -14,6 +14,7 @@
                     ["header_options"],
                     ["progressive_stamps"],
                     ["entrance_randomization"],
+                    ["force_basto_gate_open"],
                     ["header_stamps"],
                     ["stamp_requirement_homelanda"],
                     ["stamp_requirement_oaklaville"],
