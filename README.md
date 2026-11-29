@@ -20,7 +20,8 @@ Download the most recent .zip file from the **Releases** and either drag it to t
 
 | AP World Version | PopTracker Pack Version |
 |------------------|-------------------------|
-| v2.1.0+          | v1.0.0+                 |
+| v2.2.0+          | v1.2.0+                 |
+| v2.1.0           | v1.1.3                  |
 
 ## Credits
 
