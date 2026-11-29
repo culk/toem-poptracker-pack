@@ -124,7 +124,7 @@ function can_reach(region_name)
     elseif region_name == "basto_secret_cave" then
         return ALL("watergun", "pickaxe")
     elseif region_name:sub(1, 5) == "basto" and region_name ~= "basto_bus_stop_bottom" then
-        return HAS("watergun")
+        return ANY("watergun", "force_basto_gate_open_on")
     end
 
     return AccessibilityLevel.Normal
