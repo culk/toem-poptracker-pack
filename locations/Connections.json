@@ -13,6 +13,16 @@
                 ]
             },
             {
+                "name": "Bus menu",
+                "access_rules": ["^$can_reach|homelanda_bus_stop"],
+                "sections": [
+                    {
+                        "name": "Bus menu                                                           ",
+                        "hosted_item": "Bus menu"
+                    }
+                ]
+            },
+            {
                 "name": "Player room exit",
                 "sections": [
                     {

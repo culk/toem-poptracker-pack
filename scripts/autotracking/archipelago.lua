@@ -160,7 +160,7 @@ function OnClear(slot_data)
     if Archipelago.PlayerNumber > -1 then
         HINTS_ID = "_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID
         CLIENT_STATUS_ID = "_read_client_status_"..TEAM_NUMBER.."_"..PLAYER_ID
-        FOUND_ENTRANCES_ID = "Slot:"..PLAYER_ID..":TraversedEntrances"
+        FOUND_ENTRANCES_ID = "toem_"..PLAYER_ID.."_"..TEAM_NUMBER.."_traversed_entrances"
         Archipelago:SetNotify({HINTS_ID, CLIENT_STATUS_ID, FOUND_ENTRANCES_ID})
         Archipelago:Get({HINTS_ID, CLIENT_STATUS_ID, FOUND_ENTRANCES_ID})
     end
@@ -331,7 +331,7 @@ function UpdateConnections(found_entrances)
         local connection_id = TRANSITIONS[tostring(found_entrances[i])]
         local connection_name = CONNECTION_MAPPING[connection_id][1]
         local destination_name = CONNECTION_MAPPING[found_entrances[i]][1]
-        print(string.format("UpdateConnections: Found destination %s from connection %s", destination_name, connection_name))
+        print(string.format("UpdateConnections: Found destination %s from connection %s", connection_name, destination_name))
         CONNECTION_BY_NAME[connection_name]:Assign(CONNECTION_BY_NAME[destination_name])
     end
     ENTRANCE_INDEX = #found_entrances + 1

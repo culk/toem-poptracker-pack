@@ -180,7 +180,7 @@ end
 
 CONNECTION_BY_NAME = {}
 CONNECTIONS_BY_REGION = {}
-for _, connection_info in ipairs(CONNECTION_MAPPING) do
+for _, connection_info in pairs(CONNECTION_MAPPING) do
     -- Create the connection.
     local name = connection_info[1]
     CONNECTION_BY_NAME[name] = Connection.New(name, "images/items/connection.png")
