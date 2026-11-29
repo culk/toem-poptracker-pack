@@ -733,6 +733,7 @@
                         "name": "Compendium - Coco crab",
                         "chest_unopened_img": "/images/items/photo_close.png",
                         "chest_opened_img": "/images/items/photo_open.png",
+                        "access_rules": ["^$HAS|watergun"],
                         "sections": [
                             {
                                 "name": ""
