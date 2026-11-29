@@ -8,25 +8,17 @@
             {
                 "type": "itemgrid",
                 "h_alignment": "left",
-                "item_margin": "8,2",
+                "item_margin": "4,2",
                 "item_size": "480,48",
                 "rows": [
-                    ["header_options"],
-                    ["progressive_stamps"],
-                    ["entrance_randomization"],
-                    ["force_basto_gate_open"],
-                    ["header_stamps"],
-                    ["stamp_requirement_homelanda"],
-                    ["stamp_requirement_oaklaville"],
-                    ["stamp_requirement_stanhamn"],
-                    ["stamp_requirement_logcity"],
-                    ["stamp_requirement_kiiruberg"],
-                    ["stamp_requirement_basto"],
-                    ["header_locations"],
-                    ["include_basto"],
-                    ["include_items"],
-                    ["include_cassettes"],
-                    ["include_achievements"]
+                    ["header_options", "header_stamps"],
+                    ["entrance_randomization", "progressive_stamps"],
+                    ["force_basto_gate_open", "stamp_requirement_homelanda"],
+                    ["header_locations", "stamp_requirement_oaklaville"],
+                    ["include_basto", "stamp_requirement_stanhamn"],
+                    ["include_items", "stamp_requirement_logcity"],
+                    ["include_cassettes", "stamp_requirement_kiiruberg"],
+                    ["include_achievements", "stamp_requirement_basto"]
                 ]
             }
         ]
