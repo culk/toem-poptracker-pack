@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.2.1",
+      "download_url": "https://github.com/culk/toem-poptracker-pack/releases/download/v1.2.1/toem_ap_tracker.zip",
+      "sha256": "650f02c62b54c13cce335e976223833bfe624c45ac57cd8ddccfd05711ae3c31",
+      "changelog": [
+        "Check release notes"
+      ]
+    },
+    {
       "package_version": "1.2.0",
       "download_url": "https://github.com/culk/toem-poptracker-pack/releases/download/v1.2.0/toem_ap_tracker.zip",
       "sha256": "6b8504673d5353c7018e971c43bf4cee10dc9d3cdf571e6c442ec6a068ad40cc",
